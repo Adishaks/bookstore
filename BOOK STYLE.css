@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    width: 100%;
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+
+ul,li,h1{
+    display: inline;
+}
+
+ul{
+    margin-left: 60%;
+}
+
+li{
+    margin-left: 50px;
+    font-weight: 800;
+}
+
+/* HOME SECTION */
+
+#home{
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/049/305/441/small/open-book-resting-on-a-wooden-table-in-a-cozy-cafe-with-blurred-lights-free-photo.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 700px;
+}
+
+.home-Content{
+    padding-top: 150px;
+    padding-left: 30%;
+    
+}
+ 
+#wel1{
+    font-size: 80px;
+    color:rgb(24, 82, 63);
+ }
+
+ #wel2{
+    font-size: 80px;
+    color:rgb(11, 78, 56);
+ }
+
+ .btns{
+    /* display: flex;
+    justify-content: space-around; */
+    margin-top: 40px;
+ }
+
+ #btn1{
+    width: 150px;
+    height: 50px;
+    background-color: rgb(24, 70, 54);
+    color: white;
+    font-size: 20px;
+    font-weight: 800;
+    border-radius: 20px;
+ }
+
+ #btn2{
+    width: 150px;
+    height: 50px;
+    background-color: white;
+    color: rgb(22, 86, 65);
+    font-size: 20px;
+    font-weight: 800;
+    border-radius: 20px;
+    margin-left: 150px;
+ }
+
+ /* BOOK SECTION */
+
+ #booksection{
+    padding-top: 20px;
+    background-color: rgb(18, 20, 19);
+    padding-bottom: 20px;
+ }
+
+ .fambookdiv{
+    text-align: center;
+ }
+
+ #fambookhead{
+    font-size: 50px;
+    color:rgb(40, 113, 40);
+ }
+
+ .parent{
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-around;
+ }
+
+ .card{
+    width: 310px;
+    background-color: rgb(54, 133, 54);
+    padding: 10px;
+ }
+
+ #para{
+    padding-top: 10px;
+
+ }
+
+ /*book button*/
+
+ .BOOKbtns{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 20px;
+ }
+
+ #BOOKbtn1{
+    width: 150px;
+    height: 50px;
+    background-color: white;
+    color: rgb(22, 86, 65);
+    font-size: 10px;
+    font-weight: 800;
+    border-radius: 20px;
+ }
+
+ #BOOKbtn2{
+    width: 150px;
+    height: 50px;
+    background-color: white;
+    color: rgb(22, 86, 65);
+    font-size: 10px;
+    font-weight: 800;
+    border-radius: 20px;
+ }
